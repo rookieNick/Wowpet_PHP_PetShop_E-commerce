@@ -1,0 +1,129 @@
+.storeMapBody {
+    --primary: #ec994b;
+    --white: #ffffff;
+    --bg: url(/assets/images/home_productSlider_bg.jpg);
+    font-family: "Montserrat", sans-serif;
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 20px;
+    font-size: 1.6rem;
+    color: var(--white);
+    background: var(--bg) no-repeat center center fixed;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    /* General Styling */
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Scoped Styles for Map Page */
+    .store-map-body {
+        --primary-color: #ec994b;
+        --white: #ffffff;
+        --background-image: url(/assets/images/home_productSlider_bg.jpg);
+
+        font-family: "Montserrat", sans-serif;
+        background: var(--background-image) no-repeat center center fixed;
+        background-size: cover;
+        background-color: rgba(0, 0, 0, 0.5);
+        background-blend-mode: darken;
+        color: var(--white);
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* Heading Styling */
+    .store-map-body h1 {
+        font-size: 3rem;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        margin-bottom: 20px;
+    }
+
+    /* Map Container Styling */
+    .map-container {
+        border: 2px solid var(--primary-color);
+        border-radius: 10px;
+        overflow: hidden;
+        width: 80%;
+        max-width: 800px;
+        margin: 0 auto 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .map-container iframe {
+        width: 100%;
+        height: 450px;
+        border: none;
+    }
+
+    /* Button Styling */
+    .store-map-button {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: var(--white);
+        font-size: 1.4rem;
+        padding: 12px 24px;
+        border-radius: 30px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: all 0.3s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .store-map-button:hover {
+        background-color: #c87f38;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    background-blend-mode: darken;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.storeMapBody h1 {
+    font-size: 3rem;
+    color: var(--white);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    margin-bottom: 20px;
+}
+
+.map-container {
+    border: 2px solid var(--primary);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 80%;
+    max-width: 800px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    font-size: 1.4rem;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.button:hover {
+    background-color: #c87f38;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}

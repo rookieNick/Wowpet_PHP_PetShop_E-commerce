@@ -1,0 +1,432 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and Container */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    padding: 20px;
+    color: #333;
+}
+
+/* Order Section */
+.order-details-section {
+    max-width: 1400px; /* Increased width for larger screens */
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 40px; /* Increased padding for more space */
+}
+
+/* Order Header */
+.order-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
+}
+
+.order-header h5 {
+    font-size: 32px;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* Order Info */
+.order-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-id p {
+    font-size: 16px;
+    color: #555;
+    font-weight: 400;
+}
+
+/* Product List */
+.products-list {
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: #fff;
+    padding: 20px; /* Increased padding */
+    border: 1px solid #e0e0e0;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.product-image {
+    width: 140px; /* Increased size */
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.product-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-details p {
+    font-size: 14px;
+    color: #555;
+}
+
+.product-details p strong {
+    color: #333;
+}
+
+/* Order Summary */
+.order-summary {
+    margin-top: 30px;
+    border-top: 2px solid #e0e0e0;
+    padding-top: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.summary-item p {
+    font-size: 16px;
+    color: #555;
+}
+
+.summary-item p strong {
+    font-weight: 600;
+    color: #000;
+}
+
+/* Payment & Cancel Buttons */
+.payment-cancel-form {
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+    gap: 15px; /* Space between the buttons */
+    margin-top: 30px;
+    position: relative;
+    padding: 10px;
+}
+
+/* General Button Styles */
+button, 
+input[type="submit"], 
+a.cancel-btn, 
+a.back-btn, 
+div.paid-status-display-only {
+    display: inline-block;
+    padding: 10px 20px; /* Consistent padding */
+    font-size: 14px; /* Consistent font size */
+    font-weight: bold; /* Consistent font weight */
+    border-radius: 8px; /* Same border radius */
+    text-align: center; /* Center-align text */
+    line-height: 1; /* Prevent buttons from stretching vertically */
+    box-sizing: border-box; /* Include padding in width/height calculations */
+    transition: all 0.3s ease;
+}
+
+/* Pay Now Button */
+/* Pay Now Button */
+/* Pay Now Button */
+.payment-btn {
+    background-color: #ff3333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: auto; /* Button size adapts to content */
+    max-width: 200px; /* Limit width */
+    padding: 10px 20px; /* Adjust padding for a balanced look */
+    text-align: center;
+    margin-left: auto; /* Align to the right */
+    border-radius: 12px; /* Rounded corners */
+    transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+.payment-btn:hover {
+    background-color: #e60000;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.payment-btn:active {
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.payment-btn:focus {
+    outline: none;
+    border: 2px solid #e60000;
+}
+
+/* Disabled Button Style */
+.payment-btn:disabled,
+.payment-btn.disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Paid Status Display */
+.paid-status-display-only {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Cancel Order Button */
+.cancel-btn {
+    background-color: #ccc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    max-width: 150px; /* Limit width of cancel button */
+    width: 100%; /* Ensures buttons have equal width within the max-width */
+    box-sizing: border-box; /* Box-sizing for accurate width calculation */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #999;
+}
+
+.cancel-btn:active {
+    background-color: #888;
+}
+
+/* Refunded Button */
+.refunded-btn {
+    background-color: #FF6F61; /* Soft red color for refunded */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: not-allowed;
+    width: auto; /* Auto width to fit the content */
+    max-width: 150px; /* Prevents it from becoming too wide */
+    text-align: center;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.refunded-btn:disabled {
+    background-color: #E4E4E4; /* Light gray background when disabled */
+    color: #A0A0A0; /* Lighter text color */
+    cursor: not-allowed;
+}
+
+/* Back Button */
+.back-btn {
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    width: 100%; /* Ensures buttons have equal width */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #0056b3;
+    color: #f8f9fa;
+}
+
+/* Align Buttons in Form */
+.payment-cancel-form {
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+    gap: 15px; /* Space between the buttons */
+    margin-top: 30px;
+    position: relative;
+}
+
+/* Back Button Container */
+.back-btn-container {
+    margin-right: auto; /* Pushes the back button to the left-most side */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .payment-cancel-form {
+        flex-direction: column;
+        align-items: stretch; /* Full-width buttons on mobile */
+        gap: 10px;
+    }
+
+    .payment-btn,
+    .cancel-btn,
+    .back-btn,
+    .refunded-btn {
+        width: 100%; /* Ensure buttons take full width on small screens */
+    }
+
+    .back-btn-container {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
+.payment-btn[value="Out of Stock"] {
+    width: auto;
+    max-width: 200px;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 14px;
+    background-color: #ffcccc; /* Light red to indicate a warning */
+    color: #333;
+    border: 1px solid #ff8888;
+    border-radius: 5px;
+    cursor: not-allowed;
+}
+.voucher_container {
+    display: flex;
+}
+
+
+#voucher-form {
+    width: 80%;
+}
+
+.right-align {
+
+    text-align: right;
+    width: 20%;
+}
+/* General form styling */
+#voucher-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* Section styling */
+.voucher-section {
+    margin-bottom: 20px;
+}
+
+.voucher-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Label styling */
+.voucher-radio-options label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Dropdown styling */
+#voucher-select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    color: #555;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+#voucher-select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Disabled option styling */
+#voucher-select option:disabled {
+    color: #bbb;
+}
+
+/* Button styling (if any buttons are added) */
+button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Error message styling */
+.voucher-container p {
+    color: #ff4d4d;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #voucher-form {
+        padding: 15px;
+    }
+
+    .voucher-container {
+        gap: 10px;
+    }
+
+    #voucher-select {
+        font-size: 13px;
+    }
+
+    button {
+        font-size: 13px;
+        padding: 8px 15px;
+    }
+}
+

@@ -1,0 +1,68 @@
+.notification_wrapper {
+    position: fixed;
+    top: 15px;
+    right: 250px;
+    border-radius: 10px;
+    padding: 10px 20px;
+
+    cursor: pointer;
+}
+
+.notifications_container {
+    background-color: white;
+    border: 1px solid black;
+    z-index: 999;
+    position: fixed;
+    top: 60px;
+    right: 250px;
+    border-radius: 10px;
+
+
+    display: none; /* Ensure it's initially hidden */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+}
+
+.notifications_container.show {
+    opacity: 1;
+}
+
+.eachNotificationWrapper {
+    padding: 10px 20px;
+    border: 1px solid black;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eachNotificationWrapper:first-child {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.eachNotificationWrapper:last-child {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.eachNotificationWrapper:not(:first-child):not(:last-child) {
+    border-radius: 0;
+}
+
+.notification_count {
+    position: absolute;
+    top: 0px; /* Adjust to place at the top-right corner */
+    right: 5px; /* Adjust to place at the top-right corner */
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 5px 8px;
+    z-index: 99;
+    display: inline-block;
+    text-align: center;
+}
+

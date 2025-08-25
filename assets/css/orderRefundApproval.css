@@ -1,0 +1,93 @@
+.refund-details {
+    margin-top: 20px;
+    border-top: 2px solid #ddd;
+    padding-top: 15px;
+    max-width: 50%; /* Restrict the width to half of the page */
+    margin: 0 auto;  /* Center the element horizontally */
+}
+
+.refund-detail {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+}
+
+.refund-detail p {
+    margin: 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.refund-detail strong {
+    font-weight: 600;
+    color: #000;
+}
+
+/* Modal styles */
+.modal {
+    display: none; /* Hide by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: hidden; /* Prevent scroll */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    backdrop-filter: blur(5px); /* Apply blur to the background */
+    transition: backdrop-filter 0.3s ease; /* Smooth blur transition */
+}
+
+/* Animation for image enlargement */
+.modal-open .modal-content {
+    animation: zoomIn 0.3s ease-in-out;
+}
+
+/* The Modal Content (the image) */
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%; /* Adjust this value as needed */
+    max-width: 700px;
+    transition: transform 0.3s ease; /* Smooth image transform */
+    transform: scale(0.8); /* Start from a smaller size */
+}
+
+/* Add zoom-in effect when the modal is opened */
+@keyframes zoomIn {
+    0% {
+        transform: scale(0.8); /* Start from a smaller size */
+    }
+    100% {
+        transform: scale(1); /* Final size */
+    }
+}
+
+/* Caption text (optional) */
+#caption {
+    text-align: center;
+    color: #ccc;
+    padding: 10px;
+}
+
+/* The Close Button */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}

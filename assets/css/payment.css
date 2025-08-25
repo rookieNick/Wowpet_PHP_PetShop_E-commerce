@@ -1,0 +1,343 @@
+/* Global Styles */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 40px;  /* Fixed padding for the entire website */
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Global Styles */
+html, body {
+    height: 100%;  /* Make sure the height is 100% of the viewport */
+}
+
+/* Main Container */
+.container {
+    width: 90%;               /* Increased width to 90% of the screen */
+    /* height: 90%; */
+    max-width: 70%;         /* Optional: Set a higher max-width for larger screens */    
+    margin: auto;             /* Centering the container */
+    margin-top: 85px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;            /* Optional: Add padding if needed */
+}
+
+
+/* Page Title */
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #007BFF;
+    margin-bottom: 15px;
+}
+
+/* Layout for Contact Info and Order Summary */
+.contact-order {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;  /* Fixed padding for the layout */
+}
+
+/* Adjust the payment method (left) and order summary (right) layout */
+.contact-info {
+    flex: 2 1 calc(66% - 20px); /* Larger left section (2/3) */
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.order-summary {
+    flex: 1 1 calc(33% - 20px); /* Smaller right section (1/3) */
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info h2,
+.order-summary h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.contact-info label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.contact-info input,
+.contact-info textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+.contact-info button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact-info button:hover {
+    background-color: #0056b3;
+}
+
+/* Order Summary Section */
+.order-summary {
+    margin-top: 20px;
+    width: 35%; /* Fixed width */
+    height: 650px; /* Fixed height */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.order-summary img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+.order-summary .details {
+    flex: 1;
+}
+
+.summary-item {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.summary-item.total {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #007BFF;
+}
+
+/* Payment Method Section */
+fieldset {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+legend {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #444;
+    padding: 0 10px;
+}
+
+.label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    color: #555;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.field--text input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.field--select select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    appearance: none;
+}
+
+/* Payment Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-order {
+        flex-direction: column;
+        padding: 0 10px;  /* Adjusted padding for smaller screens */
+    }
+
+    .contact-info,
+    .order-summary {
+        flex: 1 1 100%;
+    }
+
+    .order-summary img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+.payment-methods {
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    width: 60%; /* Fixed width */
+    height: 650px; /* Fixed height */
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.payment-tabs {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+    flex: 1;
+    font-weight: bold;
+}
+
+.tab:hover {
+    background-color: #ddd;
+}
+
+.payment-form {
+    display: none;
+}
+
+.payment-form .form-group {
+    margin-bottom: 15px;
+}
+
+.payment-form input[type="text"],
+.payment-form input[type="password"],
+.payment-form select,
+.payment-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.payment-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.payment-form button:hover {
+    background-color: #45a049;
+}
+
+.payment-container {
+    display: flex;
+    gap: 20px;
+}
+
+.payment-methods {
+    flex: 2 1 60%; /* Increase the size of the left section */
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.order-summary {
+    flex: 1 1 35%; /* Decrease the size of the right section */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    background-color: #f9f9f9;
+}
+
+.order-summary h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.cancel-button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cancel-btn {
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.cancel-btn:hover {
+    background-color: darkred;
+}

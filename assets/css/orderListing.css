@@ -1,0 +1,62 @@
+    /* Base Button Styles */
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons Container */
+.button-container {
+    display: flex; /* Use flexbox to arrange items horizontally */
+    gap: 10px; /* Space between buttons */
+}
+
+/* Base Button Styles */
+.button {
+    display: inline-block;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Cancel Order Button */
+.button.danger {
+    background-color: #e63946; /* Red for cancel */
+    color: #fff;
+    border: 1px solid #b02a37;
+}
+
+.button.danger:hover {
+    background-color: #b02a37;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Approve Request Button */
+.button.approve {
+    background-color: #2a9d8f; /* Green for approval */
+    color: #fff;
+    border: 1px solid #20756e;
+}
+
+.button.approve:hover {
+    background-color: #20756e;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+/* Style for disabled buttons */
+.disabled {
+    pointer-events: none;  /* Disable clicking */
+    opacity: 0.5;          /* Make the button appear grayed-out */
+}

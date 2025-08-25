@@ -1,0 +1,259 @@
+/* General container styling */
+.container {
+    width: 95%;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    justify-content: space-between; /* Space between cart and summary */
+    gap: 20px;
+    padding: 20px;
+    margin: 0 auto; /* Center the container */
+}
+
+/* Cart column styling */
+.col-main {
+    display: flex; /* Set layout as horizontal flexbox */
+    width: 35%; /* Take more space for the cart */
+    background: rgb(240, 240, 240);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 350px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Summary column styling */
+.col-summary {
+    width: 20%;
+    height: 380px;
+    flex: 0; /* Take 1x space compared to the cart */
+    background: rgb(240, 240, 240);
+    border-radius: 10px;
+    margin: 80px 80px 80px 150px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Summary section styling */
+.cart-actions {
+    margin-top: 10px;
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(240, 240, 240);
+    border-radius: 8px;
+    padding: 120px 20px 20px 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Cart item layout */
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    height: 120px;
+}
+
+
+/* Product image styling */
+.cart-image img {
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Product details */
+.cart-details {
+    flex-grow: 1;
+    padding: 0 15px;
+    font-size: 18px;
+}
+
+/* Quantity controls container */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Space between buttons and input */
+}
+
+/* Adjusted Quantity Input */
+.quantity-controls input[type="number"] {
+    width: 60px;
+    height: 40px;
+    text-align: center;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Square buttons for increase/decrease */
+.quantity-controls .decrease-button,
+.quantity-controls .increase-button {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px; /* Square buttons */
+}
+
+.quantity-controls .decrease-button:hover,
+.quantity-controls .increase-button:hover {
+    background-color: #0056b3;
+}
+
+/* Remove button styling */
+.remove-button {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-left: 25px;
+}
+
+.remove-button:hover {
+    background-color: #c82333;
+}
+
+.cart-actions .total-price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.view-orders-button {
+    text-decoration: none;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block; /* Makes the <a> act as a block within inline flow */
+    white-space: nowrap; /* Prevents the content inside the <a> from wrapping */
+    text-align: center; /* Centers text inside the button */
+
+}
+
+.view-orders-button:hover {
+    background-color: #218838;
+}
+
+/* Confirm Order Button */
+.confirm-order-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.confirm-order-button:hover {
+    background-color: #0056b3;
+}
+
+/* Disabled State */
+.confirm-order-button:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+
+
+/* Style for the price before promotion */
+.beforePromo {
+    text-decoration: line-through; /* Cross out the text */
+    color: #888; /* Gray color to deemphasize */
+}
+
+/* Style for the promotional price */
+.afterPromo {
+    color: #e63946; /* Highlighted red color */
+    font-weight: bold; /* Make it bold */
+}
+
+/* General Styling for Cart Search Section */
+.cart-search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 90px; /* Reduced margin for compact design */
+    padding: 15px; /* Reduced padding */
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1); /* Softer shadow */
+    max-width: 500px; /* Smaller max width */
+    margin-left: 350px; /* Adjusted alignment */
+}
+
+/* Styling for the Search Form */
+.cart-search .search-form {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 8px; /* Reduced gap */
+}
+
+/* Input Field Styling */
+.cart-search .search-form .form-control {
+    flex: 1;
+    padding: 8px 12px; /* Smaller padding */
+    font-size: 14px; /* Reduced font size */
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-shadow: inset 0px 1px 2px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease;
+}
+
+/* Focus Effect for Input */
+.cart-search .search-form .form-control:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0px 0px 3px rgba(0, 123, 255, 0.4);
+}
+
+/* Button Styling */
+.cart-search .search-form .btn {
+    padding: 8px 15px; /* Smaller padding */
+    font-size: 14px; /* Reduced font size */
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Hover Effect */
+.cart-search .search-form .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cart-search {
+        max-width: 85%; /* Take up more space on smaller screens */
+        padding: 10px;
+    }
+
+    .cart-search .search-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cart-search .search-form .btn {
+        width: 100%;
+    }
+}
+

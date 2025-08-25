@@ -1,0 +1,131 @@
+.upload-area {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  text-align: center;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+.upload-area.drag-over {
+  border-color: #00bfff;
+  background-color: #e6f7ff;
+}
+.file-list {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.file-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+#productBtn {
+  margin-top: 100px;
+}
+
+
+.form-control {
+  height: 100%;
+    width: 100%;
+    /* border: none; */
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 6px;
+}
+
+.btn-primary {
+  background-color: blue;
+  color: white;
+}
+
+.btn-danger {
+  background-color: red;
+  color: white;
+}
+
+
+.btn-success {
+  background-color: green;
+  color: white;
+}
+
+.button-field {
+  display: flex;
+}
+
+.updateBtnContainer, .statusBtnContainer {
+  width: 50%;
+}
+
+
+
+.form-section {
+  display: block;
+}
+
+.form {
+  /* height: 100vh; */
+}
+
+
+
+
+
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo-container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.photo-container img {
+  width: 150px;
+  height: 150px;
+  border-radius: 5px;
+}
+
+.delete-button {
+  position: absolute;
+  top: 30px;
+  right: 5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-button:hover {
+  background: darkred;
+}
+
+
+#addProductForm {
+  z-index: -999;
+}
+
+
+#photos {
+  padding: 10px 15px;
+}
+
+#addProductPic {
+  padding: 10px 15px;
+}

@@ -1,0 +1,254 @@
+/* General Styling */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h5 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* Product List */
+.products-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.product-card {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.product-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.product-image {
+    max-width: 100px;
+    max-height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-details p {
+    margin: 5px 0;
+}
+
+.order-summary {
+    margin-top: 20px;
+    border-top: 2px solid #ddd;
+    padding-top: 15px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+/* Form Sections */
+.form-section {
+    margin-top: 30px;
+    border-top: 2px solid #ddd;
+    padding-top: 20px;
+}
+
+.form-section h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+label,
+select,
+textarea,
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* General Button Styles */
+button,
+a.back-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+    /* Set to auto to adjust based on content */
+    text-decoration: none;
+    /* Remove underline for the anchor */
+    display: inline-block;
+    text-align: center;
+}
+
+button:hover,
+a.back-btn:hover {
+    opacity: 0.9;
+}
+
+button:active,
+a.back-btn:active {
+    background-color: #45a049;
+}
+
+/* Submit Button Styling */
+button.submit-btn {
+    background-color: #4CAF50;
+    /* Green */
+    width: auto;
+    /* Adjust width based on content */
+}
+
+/* Back Button Styling (Anchor) */
+a.back-btn {
+    background-color: #f44336;
+    /* Red */
+}
+
+a.back-btn:hover {
+    background-color: #e53935;
+}
+
+a.back-btn:active {
+    background-color: #d32f2f;
+}
+
+/* Disabled Button Styling */
+button:disabled,
+a.back-btn:disabled {
+    background-color: #ccc;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    /* Align buttons on opposite sides */
+    gap: 10px;
+    /* Add some space between the buttons */
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .product-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Product Image Styling */
+    .product-image {
+        width: 150px;
+        /* Adjust size as needed */
+        height: 150px;
+        border: 5px solid #ddd;
+        /* Light border for the frame */
+        border-radius: 8px;
+        /* Rounded corners */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        /* Subtle shadow for depth */
+        object-fit: cover;
+        /* Ensure the image retains aspect ratio */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        /* Smooth hover effect */
+    }
+
+    /* Hover Effect for Product Image */
+    .product-image:hover {
+        transform: scale(1.05);
+        /* Slight enlargement on hover */
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        /* Enhance shadow on hover */
+    }
+
+    .summary-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    button,
+    a.back-btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    /* Position buttons correctly on smaller screens */
+    .form-section {
+        display: block;
+        text-align: center;
+    }
+}
+
+/* Image Previews */
+.image-previews-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.image-previews-container img {
+    width: 100px;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #f9f9f9;
+    object-fit: cover;
+}
+
+.image-preview {
+    position: relative;
+    display: inline-block;
+}
+
+.image-preview .remove-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    padding: 0;
+    transition: background 0.3s ease;
+}
+
+.image-preview .remove-btn:hover {
+    background: rgba(255, 0, 0, 0.8);
+}

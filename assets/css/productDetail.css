@@ -1,0 +1,795 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+.productDetailSection {
+    padding-top: 2.5cm;
+    background-color: rgb(246, 246, 246);
+}
+
+/*TOP SECTION START*/
+
+.top_section {
+    width: 80%;
+    margin: 0px auto;
+    padding: 20px 0 80px 0;
+    display: flex;
+    justify-content: space-around;
+
+    background-color: rgb(255, 255, 255);
+}
+
+.preview {
+    width: 500px;
+
+    /* background-color: rgb(221, 221, 221); */
+}
+
+.details {
+    width: 35%;
+
+    /* background-color: rgb(255, 237, 237); */
+}
+
+.name {
+    font-size: 3em;
+    font-family: 'Oswald';
+    padding-bottom: 15px;
+}
+
+.price {
+    font-family: 'Mukta';
+    font-size: 2em;
+}
+
+.price .original_price {
+    color: #888;
+    text-decoration: line-through;
+}
+
+/* Style for the promotion price */
+.promotion-price {
+    font-family: 'Mukta';
+    color: #e63946; /* Highlighted red color for the promotion price */
+    font-weight: bold;
+    margin-left: 15px; /* Small spacing between the original and promo price */
+}
+
+.promotion_percentage {
+    background-color: rgba(255, 99, 71, 0.1); /* Light transparent background (e.g., light tomato color) */
+    color: #e63946; /* Bold red text for emphasis */
+    font-size: 0.9em; /* Slightly smaller font size */
+    font-weight: bold;
+    border: 1px solid rgba(230, 57, 70, 0.3); /* Thin transparent border */
+    border-radius: 5px; /* Rounded corners */
+    padding: 2px 5px; /* Padding for spacing */
+    margin-left: 15px; /* Space between the price and percentage */
+    text-align: center;
+}
+
+#image_preview {
+    width: 40vw;
+    height: 40vw;
+
+    max-width: 500px;
+    object-fit: contain;
+}
+
+#video_preview {
+    width: 40vw;
+    height: 40vw;
+
+    max-width: 500px;
+}
+
+.more_images_preview {
+    display: flex;
+    align-items: center;
+
+    background-color: rgb(221, 221, 221);
+    width: 100%;
+    height: 12.5vh;
+
+    overflow: hidden;
+    overflow-x: auto;
+    /* Allow horizontal scrolling */
+    white-space: nowrap;
+    /* Prevent wrapping of images */
+
+}
+
+.more_images_preview img {
+    height: 75px;
+    width: 75px;
+    margin-right: 5px;
+    margin-top: 5px;
+
+    transition: all 1s ease;
+}
+
+.more_images_preview img:hover {
+    filter: brightness(110%);
+    border: 1px solid grey;
+
+    transition: all .5s ease;
+    transform: scale(120%);
+    border-radius: 10px;
+
+    animation: color infinite 2s;
+}
+
+.thumbnail {
+    cursor: pointer;
+}
+
+
+
+@keyframes color {
+    from {
+        border: 1px solid grey;
+    }
+
+    50% {
+        border: 1px solid lightgreen;
+    }
+
+    100% {
+        border: 1px solid grey;
+    }
+}
+
+
+.productDetailSection form h3 {
+    font-family: 'Oswald';
+    font-size: 2em;
+    margin-top: 20px;
+}
+
+
+
+.chooseSize {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+    flex: 1 1 30px;
+    width: 100%;
+
+}
+
+.chooseSize input {
+    margin-right: 15px;
+}
+
+.chooseSize label {
+    background-color: white;
+    font-family: 'Poppins';
+    font-weight: bold;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.chooseQuantity input {
+    height: 40px;
+    width: 130px;
+    padding-left: 15px;
+    font-size: 1.25em;
+    font-weight: bold;
+    font-family: 'Oswald';
+}
+
+
+
+
+.productDetailSection .submitBtn {
+    width: 100%;
+    height: 50px;
+    font-weight: bold;
+    font-family: 'Oswald';
+    font-size: 2em;
+    margin-top: 30px;
+    color: rgb(0, 0, 0);
+    background-color: lightgreen;
+    border: 1px solid grey;
+
+    position: relative;
+    overflow: hidden;
+    transition: all 1s ease;
+    z-index: 1;
+
+    cursor: pointer;
+}
+
+#outOfStockBtn {
+    background-color: lightgrey;
+}
+
+.productDetailSection #addToCartBtn:hover {
+    border: 1px solid lightgreen;
+    transition: all 1s ease;
+    z-index: 5
+}
+
+.productDetailSection #addToCartBtn::before {
+    content: "";
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    transform: translateX(-100%);
+    transition: all 1s ease;
+    z-index: 2;
+}
+
+.productDetailSection #addToCartBtn:hover::before {
+    transition: all 1s ease;
+    transform: translateX(0);
+}
+
+.productDetailSection #addToCartBtn::after {
+    content: "Add To Cart";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0);
+    color: rgba(255, 255, 255, 0);
+    z-index: 3;
+    transition: all 1s ease;
+    overflow: hidden;
+}
+
+.productDetailSection #addToCartBtn:hover::after {
+    color: black;
+    transition: all 3s ease;
+}
+
+
+
+/*TOP SECTION END*/
+
+
+/*MID SECTION START*/
+.mid_section {
+    width: 80%;
+    margin: 0px auto;
+
+    font-family: 'Oswald';
+    /* display: flex; */
+    /* justify-content: space-between; */
+
+    padding: 25px 0;
+}
+
+
+
+.description {
+    width: 80%;
+    /* background-color: rgb(205, 205, 205); */
+    margin-bottom: 50px;
+}
+
+.description h2 {
+    border-bottom: 1px solid grey;
+    font-size: 2em;
+    padding-bottom: 10px;
+}
+
+.subtopic {
+    border-bottom: 1px solid grey;
+}
+
+.subtopic h3 {
+    font-size: 1.5em;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.subtopic li,
+.subtopic p {
+    font-family: 'Mukta';
+}
+
+.subtopic ul,
+.subtopic h4,
+.subtopic p {
+    /* background-color: white; */
+    width: 100%;
+    margin: 0;
+}
+
+
+
+
+.rate_review_container h2 {
+    border-bottom: 1px solid grey;
+    font-size: 2em;
+    padding-bottom: 10px;
+}
+
+
+.rate_review_container {
+    /* background-color: lightblue; */
+    width: 80%;
+
+}
+
+.rate_review_container table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.rate_review_container .characteristics {
+    width: 30%;
+}
+
+.rate_review_container table,
+.rate_review_container td {
+    border: 1px solid grey;
+    border-collapse: collapse;
+    font-size: 1.25em;
+}
+
+.rate_review_container td {
+    padding: 10px 0 10px 10px;
+}
+
+
+/*arrow*/
+.subtopic img {
+    width: 30px;
+    height: 30px;
+    float: right;
+}
+
+
+
+
+
+
+/* REVIEW START */
+.form_input_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reviewBtnContainer {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+
+
+
+
+.review_form_container {
+    margin-bottom: 50px;
+}
+
+
+.reviewer_container {
+    display: flex;
+    align-items: center;
+}
+
+
+.star_rating_container {
+    display: flex;
+    gap: 5px;
+}
+
+.star_img {
+    width: 25px;
+    height: 25px;
+
+    cursor: pointer;
+}
+
+.star_input {
+    display: none; /* Hide the radio inputs */
+}
+
+
+.custom_textarea {
+    resize: none;
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+
+
+.upload_img_input {
+    display: block;
+    padding: 10px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+    color: #495057;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload_img_input:hover {
+    background-color: #e9ecef;
+    border-color: #b3b9bf;
+}
+
+.review_submitBtn {
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #47e100;
+    border: 1px solid #47e100;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.review_submitBtn:hover {
+    background-color: #00ad23;
+    border-color: #00ad23;
+}
+
+.review_cancelBtn {
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #007bff;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.review_cancelBtn:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+}
+
+.review_deleteBtn {
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #ff0000;
+    border: 1px solid #ff0000;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.review_deleteBtn:hover {
+    background-color: #a70202;
+    border-color: #b40505;
+}
+
+
+
+.review_container {
+    margin: 40px 0;
+}
+
+.editReviewIcon {
+    width: 20px;
+    height: 20px;
+    float: right;
+    cursor: pointer;
+}
+
+
+
+.reviewer_container {
+    display: flex;
+    align-items: center;
+}
+
+.reviewer_profile {
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50px;
+}
+
+
+.review_star img {
+    width: 25px;
+    height: 25px;
+}
+
+.review_desc p {
+    word-wrap: break-word;
+}
+
+
+.review_img_wrapper img {
+    width: 100px;
+    height: 100px;
+}
+
+.existing_review_images {
+    display: flex;
+}
+
+.existing_image_wrapper img {
+    width: 100px;
+    height: 100px;
+}
+
+
+
+.delete-button {
+    position: absolute;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .delete-button:hover {
+    background: darkred;
+  }
+
+
+.review_date p {
+    color: rgb(150, 150, 150);
+}
+
+
+.own_review {
+    background-color:rgba(175, 175, 175, 0.403);
+    padding: 20px;
+    border-radius: 20px;
+}
+/* REVIEW END */
+
+
+
+
+
+
+
+
+/*MID SECTION END*/
+
+/*BOTTOM SECTION START*/
+.bottom_section {
+    background: #EEE;
+    width: 80%;
+    margin: 0 auto;
+    font-family: 'Oswald';
+
+    padding-bottom: 20px;
+}
+
+.bottom_section h2 {
+    font-size: 2em;
+    padding: 5px 0 5px 10px;
+}
+
+.others {
+    display: flex;
+}
+
+.others img {
+    width: 250px;
+    height: 250px;
+}
+
+
+.otherProduct {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 250px;
+    height: 350px;
+
+    text-decoration: none;
+    color: black;
+}
+
+.others p {
+    font-size: 1.25em;
+    font-weight: bold;
+    text-align: justify;
+    position: relative;
+    left: -100%;
+}
+
+.otherProduct img:hover+p {
+    transition: all 1s ease;
+    transform: translateX(100%);
+}
+
+.others img:hover {
+    filter: brightness(90%);
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1200px) {
+
+    .productDetailSection {
+        padding-top: 3.5cm;
+    }
+
+    /*TOP SECTION START*/
+
+    .top_section {
+        width: 95%;
+        margin: 0px auto;
+    }
+
+    #image_preview {
+        width: 40vw;
+        height: 40vw;
+    }
+
+    .preview {
+        width: 40vw;
+        height: 40vw;
+    }
+
+    /*TOP SECTION END*/
+
+    /*BOTTOM SECTION START*/
+    .bottom_section {
+        width: 90%;
+    }
+
+    .others img {
+        width: 25vw;
+        height: 25vw;
+    }
+
+
+    .otherProduct {
+        width: 25vw;
+        height: 35vw;
+
+    }
+
+    .others p {
+        font-size: 2vw;
+    }
+
+    /*BOTTOM SECTION END*/
+
+}
+
+
+
+@media screen and (max-width: 980px) {
+    /*TOP SECTION START*/
+
+
+    .top_section {
+        display: block;
+    }
+
+    .preview {
+        width: 100%;
+        display: flex;
+    }
+
+    .more_images_preview {
+        justify-content: space-evenly;
+    }
+
+    .more_images_preview img {
+        height: 12.5vw;
+        width: 12.5vw;
+        margin: 0;
+    }
+
+    .details {
+        width: 100%;
+    }
+
+    .name,
+    .price {
+        font-size: 5vw;
+    }
+
+    .chooseSize {
+        width: 80%;
+    }
+
+    .details button {
+        width: 50%;
+    }
+
+    /*TOP SECTION END*/
+
+    /*MID SECTION START*/
+    .mid_section {
+        display: block;
+    }
+
+    .description {
+        width: 100%;
+        margin: 20px 0 50px 0;
+    }
+
+    .rate_review_container {
+        width: 100%;
+    }
+
+    /*MID SECTION END*/
+
+
+
+}
+
+@media screen and (max-width: 500px) {
+    .preview {
+        display: block;
+        background-color: rgb(221, 221, 221);
+        height: 100%;
+        width: 100%;
+    }
+
+    #image_preview {
+        width: 100%;
+        height: 100%;
+    }
+
+    .more_images_preview {
+        background-color: rgb(221, 221, 221);
+    }
+
+    .more_images_preview img {
+        width: 25%;
+        height: 25%;
+    }
+
+
+}
+
+
+
+#stockLeft {
+    font-family: 'Oswald';
+}
